@@ -20,3 +20,4 @@ Daily automated build logs and commit history tracking.
 - [2025-08-22T20:51:26] test(agent): add unit test coverage for stateful agent fallback mechanism
 - [2025-08-22T17:47:15] perf(cache): implement redis caching layer for frequent queries
 - [2025-08-23T08:18:12] fix(auth): handle expired session token edge case gracefully
+- [2025-08-24T18:18:23] feat(multimodal): integrate whisper audio transcription service

@@ -44,3 +44,4 @@ Daily automated build logs and commit history tracking.
 - [2025-08-27T08:33:44] feat(db): optimize PostgreSQL query performance and indexing
 - [2025-08-27T18:21:46] refactor(ui): streamline component layout and state management
 - [2025-08-27T21:08:21] feat(llm): add fallback retry mechanism for API rate limits
+- [2025-08-27T13:08:08] feat(multimodal): integrate whisper audio transcription service

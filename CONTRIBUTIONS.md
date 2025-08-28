@@ -45,3 +45,4 @@ Daily automated build logs and commit history tracking.
 - [2025-08-27T18:21:46] refactor(ui): streamline component layout and state management
 - [2025-08-27T21:08:21] feat(llm): add fallback retry mechanism for API rate limits
 - [2025-08-27T13:08:08] feat(multimodal): integrate whisper audio transcription service
+- [2025-08-28T22:20:46] fix(evals): correct edge-case handling in tool-calling assertion loop

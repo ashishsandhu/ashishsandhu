@@ -56,3 +56,4 @@ Daily automated build logs and commit history tracking.
 - [2025-08-29T08:10:00] chore: update core dependencies and security patches
 - [2025-08-29T21:14:05] perf(vector-db): batch insert embeddings with pgvector indexing
 - [2025-08-29T08:05:29] refactor(ui): streamline component layout and state management
+- [2025-08-29T17:49:38] feat(rag): add custom chunking strategy for long context retrieval

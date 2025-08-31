@@ -60,3 +60,4 @@ Daily automated build logs and commit history tracking.
 - [2025-08-29T20:09:02] fix(auth): handle expired session token edge case gracefully
 - [2025-08-29T17:23:01] refactor(agent): optimize state transition logic in langgraph flow
 - [2025-08-31T13:54:39] test(agent): add unit test coverage for stateful agent fallback mechanism
+- [2025-08-31T12:47:37] feat(llm): add fallback retry mechanism for API rate limits

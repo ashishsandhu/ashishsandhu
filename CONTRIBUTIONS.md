@@ -88,3 +88,4 @@ Daily automated build logs and commit history tracking.
 - [2025-09-04T19:02:01] refactor(ffmpeg): optimize video rendering pipeline for 4k export
 - [2025-09-04T11:02:47] docs: update system design architecture and benchmarks
 - [2025-09-04T22:01:04] fix(auth): handle expired session token edge case gracefully
+- [2025-09-04T22:53:55] perf(vector-db): batch insert embeddings with pgvector indexing

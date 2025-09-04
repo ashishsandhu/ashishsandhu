@@ -84,3 +84,4 @@ Daily automated build logs and commit history tracking.
 - [2025-09-03T18:51:43] refactor(ui): streamline component layout and state management
 - [2025-09-03T11:52:52] fix(evals): correct edge-case handling in tool-calling assertion loop
 - [2025-09-03T21:51:57] feat(agent): implement recursive red-teaming validation loop
+- [2025-09-04T16:12:26] feat(llm): add fallback retry mechanism for API rate limits

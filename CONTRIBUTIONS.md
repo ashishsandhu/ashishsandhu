@@ -105,3 +105,4 @@ Daily automated build logs and commit history tracking.
 - [2025-09-09T11:12:27] feat(agent): implement recursive red-teaming validation loop
 - [2025-09-09T17:50:29] perf(vector-db): batch insert embeddings with pgvector indexing
 - [2025-09-09T22:30:50] refactor(ui): streamline component layout and state management
+- [2025-09-10T09:21:42] docs: append API documentation and endpoint references

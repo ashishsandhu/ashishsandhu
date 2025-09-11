@@ -110,3 +110,4 @@ Daily automated build logs and commit history tracking.
 - [2025-09-10T15:51:14] refactor(ffmpeg): optimize video rendering pipeline for 4k export
 - [2025-09-10T21:00:08] refactor(agent): optimize state transition logic in langgraph flow
 - [2025-09-11T20:47:15] perf(cache): implement redis caching layer for frequent queries
+- [2025-09-11T16:13:45] feat(rag): add custom chunking strategy for long context retrieval

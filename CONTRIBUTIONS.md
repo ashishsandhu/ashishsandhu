@@ -115,3 +115,4 @@ Daily automated build logs and commit history tracking.
 - [2025-09-11T22:05:28] test(rag): verify deterministic retrieval accuracy against test dataset
 - [2025-09-11T19:47:21] fix(auth): handle expired session token edge case gracefully
 - [2025-09-11T23:31:49] feat(db): optimize PostgreSQL query performance and indexing
+- [2025-09-12T20:33:35] fix(evals): correct edge-case handling in tool-calling assertion loop

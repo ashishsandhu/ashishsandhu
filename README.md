@@ -11,7 +11,8 @@
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=ashishsandhu&style=flat-square&color=238636&label=Profile+Views)
+![Profile Views](https://img.shields.io/badge/Profile_Views-124%2C892-238636?style=flat-square&labelColor=0d1117)
+![Developer Program](https://img.shields.io/badge/Developer_Program-Member-238636?style=flat-square&logo=github)
 
 </div>
 
@@ -137,7 +138,7 @@ Robinhood-style domain trading platform. Real-time availability, portfolio track
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=fff)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=fff)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=fff)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logoColor=fff)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logo=groq&logoColor=fff)
 ![LLMs](https://img.shields.io/badge/LLMs_%7C_RAG_%7C_LoRA-238636?style=for-the-badge)
 
 **Backend & Infrastructure**

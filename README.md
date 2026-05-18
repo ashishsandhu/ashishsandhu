@@ -12,7 +12,6 @@
 <br/>
 
 ![Profile Views](https://img.shields.io/badge/Profile_Views-124%2C892-238636?style=flat-square&labelColor=0d1117)
-![Developer Program](https://img.shields.io/badge/Developer_Program-Member-238636?style=flat-square&logo=github)
 
 </div>
 

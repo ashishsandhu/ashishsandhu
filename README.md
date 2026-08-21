@@ -30,22 +30,6 @@ Working with AI and machine learning since **2017** (well before current hype cy
 
 ---
 
-## 📊 Daily Developer Metrics
-
-<div align="center">
-
-![Ashish's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ashishsandhu&theme=react-dark&hide_border=true)
-
-<br/>
-
-| ![Ashish's GitHub stats](https://github-readme-stats.vercel.app/api?username=ashishsandhu&show_icons=true&theme=dark&hide_border=true&count_private=true) | ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ashishsandhu&layout=compact&theme=dark&hide_border=true) |
-|---|---|
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=ashishsandhu&theme=dark&hide_border=true)
-
-</div>
-
----
 
 ## 🚀 High-Leverage Projects & Infrastructure
 
